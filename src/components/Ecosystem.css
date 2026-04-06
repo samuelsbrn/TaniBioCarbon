@@ -1,0 +1,103 @@
+.ecosystem-section {
+  background-color: var(--bg-card);
+  position: relative;
+}
+
+.eco-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 4rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.eco-node {
+  background-color: var(--bg-color);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem 1.5rem;
+  width: 280px;
+  text-align: center;
+  transition: all var(--transition-normal);
+  position: relative;
+}
+
+.eco-node:hover {
+  transform: translateY(-5px);
+  border-color: rgba(16, 185, 129, 0.3);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.eco-node.active {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.15);
+}
+
+.eco-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 1.5rem;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+}
+
+.eco-icon.primary {
+  background-color: var(--primary-color);
+  color: #000;
+}
+
+.eco-icon.secondary {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: var(--secondary-color);
+}
+
+.eco-node h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.eco-node p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.eco-path {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+}
+
+.path-icon {
+  margin-bottom: 0.5rem;
+  color: var(--primary-color);
+  opacity: 0.5;
+}
+
+.path-line {
+  width: 100%;
+  height: 2px;
+  background: dashed 2px rgba(16, 185, 129, 0.3);
+  margin: 0.5rem 0;
+}
+
+.path-arrow {
+  color: var(--primary-color);
+}
+
+@media (max-width: 992px) {
+  .eco-container {
+    flex-direction: column;
+  }
+  
+  .eco-path {
+    transform: rotate(90deg);
+    margin: 1.5rem 0;
+  }
+}
